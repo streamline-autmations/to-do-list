@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "TaskHub",
   description: "Private shared task list.",
   robots: { index: false, follow: false },
+  appleWebApp: { capable: true, title: "TaskHub", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
